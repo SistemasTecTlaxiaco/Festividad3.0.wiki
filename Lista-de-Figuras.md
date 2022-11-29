@@ -2,41 +2,51 @@
 
 Ilustración 1: Diagrama de los objetivos del sistema
 
-Ilustración 2: Diagrama de los requerimientos de información
+Ilustración 2: Catálogo de Requisitos del sistema
 
-Ilustración 3: Lista de los requerimientos de información
+Ilustración 3: Diagrama de los Requisitos de almacenamiento de Información
 
-Ilustración 4: Casos de uso de usuarios
+Ilustración 4: RI-01 Información de productos y servicios para eventos festivos
 
-Ilustración 5: Casos de uso para eventos
+Ilustración 5: RI-02 Información de los proveedores
 
-Ilustración 6: Precondición alta de usuarios
+Ilustración 6: RI-03 Información de los clientes
 
-Ilustración 7: Paso 1 alta de usuarios
+Ilustración 7: RI-04 Información de eventos festivos
 
-Ilustración 8: Paso 2 alta de usuarios
+Ilustración 8: Casos de uso de usuarios
 
-Ilustración 9: Paso 3 alta de usuarios
+Ilustración 9: Casos de uso para eventos
 
-Ilustración 10: Paso 4 alta de usuarios
+Ilustración 10: Requisitos funcionales
 
-Ilustración 11: Paso 5 alta de usuarios
+Ilustración 11:
 
-Ilustración 12: Paso 6 alta de usuarios
+Ilustración 12:
 
-Ilustración 13: Paso 7 alta de usuarios
+Ilustración 13:
 
-Ilustración 14: Postcondición alta de usuarios
+Ilustración 14:
 
-Ilustración 15: Excepción 1 alta de usuarios
+Ilustración 15:
 
-Ilustración 16: Excepción 2 alta de usuarios
+Ilustración 16:
 
-Ilustración 17: Excepción 3 alta de usuarios
+Ilustración 16:
 
-Ilustración 18: Requisitos funcionales
+Ilustración 17:
 
-Ilustración 19: Requisitos funcionales
+Ilustración 18:
 
-Ilustración 20: Requisitos no funcionales
+Ilustración 19:
+
+Ilustración 20:
+
+Ilustración 21:
+
+Ilustración 22: Usuario-Cliente
+
+Ilustración 23: Usuario-Proveedor
+
+Ilustración 24: Requisitos no funcionales
 
