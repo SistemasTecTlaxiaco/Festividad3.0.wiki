@@ -1,1 +1,1 @@
-Desarrollar una plataforma basada en la Web 3.0 para la gestión y organización de eventos festivos en la ciudad de Tlaxiaco utilizando contratos inteligentes y las mejores prácticas de ingeniería de software. 
+Plataforma basada en la Web 3.0 para la gestión y organización de eventos festivos en la ciudad de Tlaxiaco utilizando contratos inteligentes de la Web 3.0 y las mejores prácticas de ingeniería de software. 
