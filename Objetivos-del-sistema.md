@@ -12,6 +12,7 @@ Comentarios | Se le asignar√°n una cierta cantidad de puntos por cada adquisici√
 </body>
 </html>
 
+Tabla 2 Objetivo del Sistema-01
 
 <html>
 <body>
@@ -27,6 +28,7 @@ Comentarios | ninguno
 </body>
 </html>
 
+Tabla 3 Objetivo del sistema-02
 
 <html>
 <body>
@@ -42,6 +44,7 @@ Comentarios | ninguno
 </body>
 </html>
 
+Tabla 4 Objetivo del sistema-03
 
 <html>
 <body>
@@ -57,6 +60,7 @@ Comentarios | ninguno
 </body>
 </html>
 
+Tabla 5 Objetivo del sistema-04
 
 Diagrama de los objetivos del sistema: 
 
