@@ -50,8 +50,12 @@ Tabla 24 Requisito Funcional-15
 
 Tabla 25 Requisito Funcional-16
 
-Tabla 26 Requisito no funcional-01
+Tabla 26 Definición del Actor Usuario-Cliente
 
-Tabla 27 Requisito no funcional-02
+Tabla 27 Definición del Actor Usuario-Proveedor
 
-Tabla 28 Requisito no funcional-03
+Tabla 28 Requisito no funcional-01
+
+Tabla 29 Requisito no funcional-02
+
+Tabla 30 Requisito no funcional-03
