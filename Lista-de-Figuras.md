@@ -50,3 +50,9 @@ Ilustración 23: Usuario-Proveedor
 
 Ilustración 24: Requisitos no funcionales
 
+Ilustración 25: RNF-01 Eficiencia
+
+Ilustración 26: RNF-02 Seguridad lógica y de datos
+
+Ilustración 27: RNF-03 Usabilidad
+
