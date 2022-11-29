@@ -2,7 +2,7 @@
 Welcome to the Festividad3.0 wiki!
 
 # Proyecto Final
-________________
+----------------
 ## [Portada ](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Portada)
 ## [Índice](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/%C3%8Dndice)
 ## [Lista de Figuras](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Lista-de-Figuras)
