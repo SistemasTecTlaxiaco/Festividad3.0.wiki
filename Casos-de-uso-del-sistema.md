@@ -1,4 +1,4 @@
-Casos de uso del sistema
+# Casos de uso del sistema
 
 ![image](https://user-images.githubusercontent.com/71903972/204690176-68022eab-a969-4046-8b63-21ef3c991ad7.png)
 
