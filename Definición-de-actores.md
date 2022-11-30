@@ -4,7 +4,7 @@
 
 Ilustración ?: Usuario-Cliente
 
-ACT-01 Usuario-Cliente
+# ACT-01 Usuario-Cliente
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
@@ -674,7 +674,7 @@ Tabla 26 Definición del Actor Usuario-Cliente
 
 
 
-ACT-02 Usuario-Proveedor
+# ACT-02 Usuario-Proveedor
 
 ![Actor usuario-proveedor](https://user-images.githubusercontent.com/71903972/204453569-d57b50d2-175a-454f-bbea-93a4ca18674a.png)
 
