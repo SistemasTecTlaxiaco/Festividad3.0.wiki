@@ -8,7 +8,7 @@
 > > > ### **SEMESTRE:** 5US.
 > > > ### **PROYECTO TIENDA EN LINEA DE PRODUCTOS ARTESANALES** 
 > > > ### **DOCUMENTO FINAL DEL SISTEMA**
-> > > ### **Versión 2.0**
+> > > ### **Versión 1.0**
 > > > ### **TLAXIACO, OAX A 12 DE ENERO DEL 2021**
 > > > ### **REALIZADO POR:** 
 > > > ### * JOSÉ ANTONIO BALBUENA CRUZ
