@@ -1,3 +1,0 @@
-# Matriz de Rastreabilidad objetivos/requisitos
-
-![Matriz de rastreabilidad](https://user-images.githubusercontent.com/71903972/204692714-8673aa6a-db67-4cde-a77f-d492c2a6cf3d.png)
