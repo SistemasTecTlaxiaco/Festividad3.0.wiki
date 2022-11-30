@@ -2,7 +2,7 @@
 
 Ilustración 10: Requisitos funcionales
 
-RF-01 Alta de usuarios
+# RF-01 Alta de usuarios
 
 ![Registro de datos del evento](https://user-images.githubusercontent.com/71903972/204660856-30baa0f3-6cab-4e60-a7f8-3c9880f50b81.png)
 
@@ -43,7 +43,7 @@ Comentarios | La frecuencia será mucho mayor durante los dos primeros meses, pr
 
 Tabla 10 Requisito Funcional-01
 
-RF-02 Baja de usuarios
+# RF-02 Baja de usuarios
 
 ![Baja del usuario](https://user-images.githubusercontent.com/71903972/204660917-3b3628f7-9e9b-4260-9273-86275219608f.png)
 
@@ -79,7 +79,7 @@ Comentarios | Si el usuario desea darse de baja tiene un pago pendiente, puede h
 
 Tabla 11 Requisito Funcional-02
 
-RF-03 Actualizar datos del Usuario
+# RF-03 Actualizar datos del Usuario
 
 ![Actualizar datos del usuario](https://user-images.githubusercontent.com/71903972/204660961-4b9ced5a-3863-4307-9479-aad75643eb37.png)
 
@@ -119,7 +119,7 @@ Comentarios | Ninguno
 
 Tabla 12 Requisito Funcional-03
 
-RF-04 Buscar Usuario
+# RF-04 Buscar Usuario
 
 ![Buscar usuario](https://user-images.githubusercontent.com/71903972/204661029-d1a0bda2-3463-4bc0-a91f-7ced5e6abc54.png)
 
@@ -158,7 +158,7 @@ Comentarios | La frecuencia será mucho mayor durante los dos primeros meses, pr
 
 Tabla 13 Requisito Funcional-04
 
-RF-05 Verificar de cuenta de usuario
+# RF-05 Verificar de cuenta de usuario
 
 ![Autorizar cuenta del usuario](https://user-images.githubusercontent.com/71903972/204661163-6c813493-dc64-48ee-8e87-902a224cdbe6.png)
 
@@ -197,7 +197,7 @@ Comentarios | La frecuencia será mucho mayor durante los dos primeros meses, pr
 
 Tabla 14 Requisito Funcional-05
 
-RF-06 Identificación de usuario
+# RF-06 Identificación de usuario
 
 ![Identificación del usuario](https://user-images.githubusercontent.com/71903972/204661231-c5aa2138-c9da-41b0-a40f-88fcda8663fe.png)
 
@@ -235,7 +235,7 @@ Tabla 15 Requisito Funcional-06
 
 Casos de uso para el subsistema Festividad 3.0 (Proveedor):
 
-RF-07 Registro de datos del evento 
+# RF-07 Registro de datos del evento 
 
 ![Registro de datos del evento](https://user-images.githubusercontent.com/71903972/204661294-decea2a7-382a-40ec-a477-d3eac0a85ba7.png)
 
@@ -274,7 +274,7 @@ Comentarios | La frecuencia será mucho mayor durante los dos primeros meses, pr
 
 Tabla 16 Requisito Funcional-07
 
-RF-08 Eliminar datos del evento
+# RF-08 Eliminar datos del evento
 
 ![Eliminar datos del evento](https://user-images.githubusercontent.com/71903972/204661350-e1e43035-dcbf-4dc1-85a4-1f3d68826a25.png)
 
@@ -312,7 +312,7 @@ Comentarios | La frecuencia será mucho mayor durante los dos primeros meses, pr
 
 Tabla 17 Requisito Funcional-08
 
-RF-09 Actualizar datos del evento
+# RF-09 Actualizar datos del evento
 
 ![Actualizar datos del evento](https://user-images.githubusercontent.com/71903972/204661399-9c2c7b65-6591-4df9-ad1e-65abe35a4391.png)
 
@@ -351,7 +351,7 @@ Comentarios | Ninguno
 
 Tabla 18 Requisito Funcional-09
 
-RF-10 Buscar Evento
+# RF-10 Buscar Evento
 
 ![Buscar evento](https://user-images.githubusercontent.com/71903972/204661445-bc2d3d94-15b5-459d-b97b-1f1ce8ff6c86.png)
 
@@ -387,7 +387,7 @@ Comentarios | Ninguno
 
 Tabla 19 Requisito Funcional-10
 
-RF-11 Autorizar evento
+# RF-11 Autorizar evento
 
 ![Autorizar evento](https://user-images.githubusercontent.com/71903972/204661491-75ec74bc-5e7e-43dc-a68b-cac67a1d75ae.png)
 
@@ -426,7 +426,7 @@ Comentarios | La frecuencia será mucho mayor durante los dos primeros meses, pr
 
 Tabla 20 Requisito Funcional-11
 
-RF-12 Dar de baja el evento
+# RF-12 Dar de baja el evento
 
 ![Dar de baja al evento](https://user-images.githubusercontent.com/71903972/204661567-2e4323d9-bd79-4978-9196-59177f953664.png)
 
@@ -467,7 +467,7 @@ Tabla 21 Requisito Funcional-12
 
 Casos de uso del subsistema Festividad 3.0 (Clientes). 
 
-RF-13  Buscar eventos (clientes)
+# RF-13  Buscar eventos (clientes)
 
 ![Buscar evento](https://user-images.githubusercontent.com/71903972/204661609-476e34ce-5d2b-47cd-81c5-fc89d6e9bfaa.png)
 
@@ -502,7 +502,7 @@ Comentarios | La frecuencia de esta operación se supone alta debido a la demand
 
 Tabla 22 Requisito Funcional-13
 
-RF-14 Identificación de eventos (proveedor)
+# RF-14 Identificación de eventos (proveedor)
 
 ![Identificación del evento](https://user-images.githubusercontent.com/71903972/204661668-a6439d28-c7ea-480e-8fca-690a20a1c7e1.png)
 
@@ -538,7 +538,7 @@ Comentarios | ninguno
 
 Tabla 23 Requisito Funcional-14
 
-RF-15 Calendarización del evento (cliente)
+# RF-15 Calendarización del evento (cliente)
 
 ![Identificación del evento](https://user-images.githubusercontent.com/71903972/204661713-e6f6f1e6-1c42-4fb6-b3e3-3a79ace9fea2.png)
 
@@ -576,7 +576,7 @@ Comentarios | ninguno
 
 Tabla 24 Requisito Funcional-15
 
-RF-16 Pago del evento(cliente)
+# RF-16 Pago del evento(cliente)
 
 ![Pago del evento](https://user-images.githubusercontent.com/71903972/204661756-9e76d6ec-b5ed-431f-9c1d-239342a53192.png)
 
