@@ -5,7 +5,7 @@
 Ilustración 24: Modelo de Casos de uso
 
 
-RF-01 Alta de usuarios
+# RF-01 Alta de usuarios
 
 <html>
 <body>
@@ -41,7 +41,7 @@ Comentarios | La frecuencia será mucho mayor durante los dos primeros meses, pr
 
 Tabla 10 Requisito Funcional-01
 
-RF-02 Baja de usuarios
+# RF-02 Baja de usuarios
 
 <html>
 <body>
@@ -73,7 +73,7 @@ Comentarios | Si el usuario desea darse de baja tiene un pago pendiente, puede h
 
 Tabla 11 Requisito Funcional-02
 
-RF-03 Actualizar datos del Usuario
+# RF-03 Actualizar datos del Usuario
 
 <html>
 <body>
@@ -108,7 +108,7 @@ Comentarios | Ninguno
 
 Tabla 12 Requisito Funcional-03
 
-RF-04 Buscar Usuario
+# RF-04 Buscar Usuario
 
 <html>
 <body>
@@ -142,7 +142,7 @@ Comentarios | La frecuencia será mucho mayor durante los dos primeros meses, pr
 
 Tabla 13 Requisito Funcional-04
 
-RF-05 Verificar de cuenta de usuario
+# RF-05 Verificar de cuenta de usuario
 
 <html>
 <body>
@@ -176,7 +176,7 @@ Comentarios | La frecuencia será mucho mayor durante los dos primeros meses, pr
 
 Tabla 14 Requisito Funcional-05
 
-RF-06 Identificación de usuario
+# RF-06 Identificación de usuario
 
 <html>
 <body>
@@ -207,9 +207,9 @@ Comentarios | ninguno
 
 Tabla 15 Requisito Funcional-06
 
-Casos de uso para el subsistema Festividad 3.0 (Proveedor):
+# Casos de uso para el subsistema Festividad 3.0 (Proveedor):
 
-RF-07 Registro de datos del evento 
+# RF-07 Registro de datos del evento 
 
 <html>
 <body>
@@ -243,7 +243,7 @@ Comentarios | La frecuencia será mucho mayor durante los dos primeros meses, pr
 
 Tabla 16 Requisito Funcional-07
 
-RF-08 Eliminar datos del evento
+# RF-08 Eliminar datos del evento
 
 <html>
 <body>
@@ -276,7 +276,7 @@ Comentarios | La frecuencia será mucho mayor durante los dos primeros meses, pr
 
 Tabla 17 Requisito Funcional-08
 
-RF-09 Actualizar datos del evento
+# RF-09 Actualizar datos del evento
 
 <html>
 <body>
@@ -310,7 +310,7 @@ Comentarios | Ninguno
 
 Tabla 18 Requisito Funcional-09
 
-RF-10 Buscar Evento
+# RF-10 Buscar Evento
 
 <html>
 <body>
@@ -341,7 +341,7 @@ Comentarios | Ninguno
 
 Tabla 19 Requisito Funcional-10
 
-RF-11 Autorizar evento
+# RF-11 Autorizar evento
 
 <html>
 <body>
@@ -375,7 +375,7 @@ Comentarios | La frecuencia será mucho mayor durante los dos primeros meses, pr
 
 Tabla 20 Requisito Funcional-11
 
-RF-12 Dar de baja el evento
+# RF-12 Dar de baja el evento
 
 <html>
 <body>
@@ -409,9 +409,9 @@ Comentarios | La frecuencia será mucho mayor durante los dos primeros meses, pr
 
 Tabla 21 Requisito Funcional-12
 
-Casos de uso del subsistema Festividad 3.0 (Clientes). 
+# Casos de uso del subsistema Festividad 3.0 (Clientes). 
 
-RF-13  Buscar eventos (clientes)
+# RF-13  Buscar eventos (clientes)
 
 <html>
 <body>
@@ -441,7 +441,7 @@ Comentarios | La frecuencia de esta operación se supone alta debido a la demand
 
 Tabla 22 Requisito Funcional-13
 
-RF-14 Identificación de eventos (proveedor)
+# RF-14 Identificación de eventos (proveedor)
 
 <html>
 <body>
@@ -472,7 +472,7 @@ Comentarios | ninguno
 
 Tabla 23 Requisito Funcional-14
 
-RF-15 Calendarización del evento (cliente)
+# RF-15 Calendarización del evento (cliente)
 
 <html>
 <body>
@@ -505,7 +505,7 @@ Comentarios | ninguno
 
 Tabla 24 Requisito Funcional-15
 
-RF-16 Pago del evento(cliente)
+# RF-16 Pago del evento(cliente)
 
 <html>
 <body>
