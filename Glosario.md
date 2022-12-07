@@ -1,1 +1,13 @@
-a
+Wallet: Los wallets digitales o monederos electrónicos son herramientas que nos permiten hacer pagos online. El wallet almacena de forma segura las versiones virtuales de las tarjetas de débito y crédito, por lo que no tendremos que introducir los datos de nuestra tarjeta física ni llevarla con nosotros allá donde vayamos. También podemos guardar tickets digitales y vales electrónicos, para tener siempre a mano los documentos que necesitamos. 
+
+Contratos inteligentes: Los contratos inteligentes son simplemente programas almacenados en una cadena de bloques que se ejecutan cuando se cumplen condiciones predeterminadas. Por lo general, se utilizan para automatizar la ejecución de un acuerdo para que todos los participantes puedan estar seguros de inmediato del resultado, sin la participación de ningún intermediario o pérdida de tiempo. También pueden automatizar un flujo de trabajo, activando la siguiente acción cuando se cumplen las condiciones. 
+
+Persistencia de datos: La persistencia de datos es la existencia residual de datos digitales que permanecen incluso después de que se ha intentado eliminarlos o borrarlos. La persistencia de datos provoca que los datos queden intactos incluso después de una operación de eliminación de archivos, del reformateo de medios de almacenamiento que no eliminan los datos previamente escritos, o a través de propiedades físicas de los medios de almacenamiento que permiten recuperar los datos, con el riesgo de la divulgación inadvertida de información sensible. 
+
+Escalabilidad: Se entiende por escalabilidad a la capacidad de adaptación y respuesta de un sistema con respecto al rendimiento del mismo a medida que aumentan de forma significativa el número de usuarios del mismo. Aunque parezca un concepto claro, la escalabilidad de un sistema es un aspecto complejo e importante del diseño. 
+
+Performance: Desempeño con respecto al rendimiento de una computadora, un dispositivo, un sistema operativo, un programa o una conexión a una red. 
+
+Caso de uso: Un caso de uso es un artefacto que define una secuencia de acciones que da lugar a un resultado de valor observable. Los casos de uso proporcionan una estructura para expresar requisitos funcionales en el contexto de procesos empresariales y de sistema. Los casos de uso pueden representarse como un elemento gráfico en un diagrama y como una especificación de caso de uso en un documento textual. 
+
+Calendarización: Fijación anticipada de fechas para alguna actividad a lo largo de un período. 
