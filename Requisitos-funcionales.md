@@ -1,4 +1,5 @@
-![Requisitos Funcionales](https://user-images.githubusercontent.com/71903972/204658039-ad8988e3-9c95-4a85-8ec8-71d130071737.png)
+![Requisitos Funcionales](https://user-images.githubusercontent.com/71903972/206285147-0d6302f0-f467-4891-9434-13cadcc651a4.png)
+
 
 Ilustración 10: Requisitos funcionales
 
