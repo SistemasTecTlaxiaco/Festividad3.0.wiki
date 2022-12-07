@@ -4,7 +4,7 @@ Ilustración 10: Requisitos funcionales
 
 # RF-01 Alta de usuarios
 
-![Registro de datos del evento](https://user-images.githubusercontent.com/71903972/204660856-30baa0f3-6cab-4e60-a7f8-3c9880f50b81.png)
+![RF-01 Ingresar datos del usuario](https://user-images.githubusercontent.com/71903972/206292411-14005e9c-d448-4906-a805-e184e492cecc.png)
 
 Ilustración 11: RF-01 Alta de usuarios
 
