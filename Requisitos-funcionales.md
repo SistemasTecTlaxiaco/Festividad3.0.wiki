@@ -540,7 +540,7 @@ Tabla 23 Requisito Funcional-14
 
 # RF-15 Calendarización del evento (cliente)
 
-![Identificación del evento](https://user-images.githubusercontent.com/71903972/204661713-e6f6f1e6-1c42-4fb6-b3e3-3a79ace9fea2.png)
+![image](https://user-images.githubusercontent.com/71903972/206276414-e5871894-0870-47ec-9f94-96e470ec461e.png)
 
 Ilustración 25: RF-15 Calendarización del evento (cliente)
 
