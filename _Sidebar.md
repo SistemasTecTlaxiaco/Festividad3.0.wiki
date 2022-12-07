@@ -19,4 +19,4 @@ Welcome to the Festividad3.0 wiki!
 ## [Casos de Uso del Sistema ](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Casos-de-uso-del-sistema)
 ## [Requisitos No Funcionales ](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Requisitos-no-funcionales)
 ## [Matriz de Rastreabilidad ](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Matriz-de-rastreabilidad-objetivos-requisitos)
-## [Glosario ](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Matriz-de-rastreabilidad-objetivos-requisitos)
+## [Glosario ](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Glosario)
